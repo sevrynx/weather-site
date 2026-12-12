@@ -3,19 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Static page: no code, nothing loaded from other sites. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Page not found · Weather</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>Klyra Weather has been retired</title>
+  <meta name="theme-color" content="#FBFAFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13101F" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/png" href="/app/favicon.png">
   <link rel="stylesheet" href="/landing/style.css">
 </head>
 <body>
 <main class="lost">
   <div class="tiles" aria-hidden="true"><span class="c-bubblegum"></span><span class="c-sky"></span><span class="c-lemon"></span></div>
-  <h1>This page doesn't exist.</h1>
-  <p class="lead">The link may be old or mistyped.</p>
+  <h1>Klyra Weather has been retired.</h1>
+  <p class="lead">The app is no longer available or updated. Thanks for using it.</p>
+  <p class="lead">Your saved places stay encrypted in your Klyra account until you delete the account at klyra.cc/account. If you installed the Android app, you can uninstall it.</p>
   <div class="cta">
-    <a class="btn primary big" href="/">Weather home</a>
-    <a class="btn ghost big" href="/app/">Open the app</a>
+    <a class="btn primary big" href="https://klyra.cc">See the other Klyra apps</a>
   </div>
 </main>
 </body>
